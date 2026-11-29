@@ -1,0 +1,17 @@
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+xgboost==2.1.1
+imbalanced-learn==0.12.3
+mlflow==2.16.2
+dagshub==0.5.5
+joblib==1.4.2
+
+# Para el Día 2 y 3 (API y Docker)
+fastapi==0.114.2
+uvicorn==0.30.6
+pydantic==2.9.2
+
+# Para el Día 4 y 5 (Monitoreo)
+prometheus-client==0.21.0
+evidently==0.4.40

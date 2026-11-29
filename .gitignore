@@ -1,0 +1,31 @@
+# Entornos virtuales
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos (el CSV pesa mucho, no se sube)
+data/raw/*.csv
+data/processed/*.parquet
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Modelos (solo el de producción se sube)
+*.pkl
+!app/model.pkl
+
+# MLflow local
+mlruns/
+mlartifacts/
+
+# Entorno
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
