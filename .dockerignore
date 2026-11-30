@@ -1,0 +1,25 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Datos (el CSV pesa mucho)
+data/
+
+# Notebooks (no se necesitan en producción)
+notebooks/
+
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# IDE
+.vscode/
+.idea/
