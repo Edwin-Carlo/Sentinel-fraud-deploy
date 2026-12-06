@@ -138,12 +138,16 @@ Desarrollar e implementar un sistema de detección de fraude transaccional basad
 | Métricas complementarias | Precision, Recall, ROC-AUC y PR-AUC |
 | Estrategia de evaluación | División temporal |
 
-La variable objetivo del modelo se define de la siguiente manera:
+La variable objetivo se define como:
 
-| Valor de \(Y_i\) | Significado |
-| :---: | :--- |
-| **1** | Transacción fraudulenta |
-| **0** | Transacción legítima |
+```math
+Y_i =
+\begin{cases}
+1 & \text{si la transacción es fraudulenta}\\
+0 & \text{si la transacción es legítima}
+\end{cases}
+```
+
 
 # 3. Dataset y análisis de datos
 
