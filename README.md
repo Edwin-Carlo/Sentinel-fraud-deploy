@@ -140,15 +140,13 @@ Desarrollar e implementar un sistema de detección de fraude transaccional basad
 
 La variable objetivo se define como:
 
-$$
+```math
 Y_i =
 \begin{cases}
 1 & \text{si la transacción es fraudulenta}\\
 0 & \text{si la transacción es legítima}
 \end{cases}
-$$
-
----
+```
 
 # 3. Dataset y análisis de datos
 
