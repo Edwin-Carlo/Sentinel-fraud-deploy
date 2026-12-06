@@ -140,13 +140,13 @@ Desarrollar e implementar un sistema de detección de fraude transaccional basad
 
 La variable objetivo se define como:
 
-\[
+$$
 Y_i =
 \begin{cases}
 1 & \text{si la transacción es fraudulenta}\\
 0 & \text{si la transacción es legítima}
 \end{cases}
-\]
+$$
 
 ---
 
@@ -612,6 +612,7 @@ Sentinel-fraud-deploy/
 │       └── ci-cd.yml
 │
 ├── app/
+│   ├── __init__.py
 │   ├── main.py
 │   └── model.pkl
 │
@@ -626,11 +627,14 @@ Sentinel-fraud-deploy/
 │   └── data_drift_report.html
 │
 ├── src/
+│   ├── __init__.py
 │   └── monitoring_drift.py
 │
 ├── notebooks/
 │   └── 02_entrenamiento_produccion.py
 │
+├── .dockerignore
+├── build-constraints.txt
 ├── Dockerfile
 ├── docker-compose.yml
 ├── requirements.txt
